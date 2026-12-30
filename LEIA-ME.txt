@@ -1,0 +1,116 @@
+CAVALO REDEMPTION VI 0.8.3
+Montaria inspirada no Red Dead Redemption 2 para o GTA VI (PC)
+
+Chame um cavalo, monte, galope e deixe que ele acompanhe você a pé.
+Inclui rédeas nas duas mãos, corpo do cavaleiro no ritmo do cavalo, quatro
+câmeras, fôlego infinito, barra de saúde, sujeira e pelo molhado.
+Este mod não muda nenhum arquivo original do jogo.
+
+
+O QUE VOCÊ PRECISA
+
+1. GTA VI para PC, versão 1.0.2.1. Outras versões não foram testadas.
+2. VISE 1.2.0 ou mais novo, com vise-luau e vise-vfs:
+   https://github.com/letilav0/VISE/releases/latest
+
+Todo o resto já vem neste pacote.
+
+
+INSTALAR
+
+"Pasta do jogo" é a pasta onde o VISE está instalado.
+
+1. Feche o jogo.
+2. Instale o VISE, se ainda não tiver.
+3. Copie o que está dentro de "copiar-para-o-jogo" para a pasta do jogo.
+   Se o Windows perguntar, aceite juntar as pastas.
+4. Abra o jogo e aperte H num lugar aberto. A primeira chamada pode levar
+   alguns segundos.
+
+No arquivo vise.log deve aparecer "cavalo_vi: versao 0.8.3 carregada".
+
+
+COMANDOS
+
+Ação                          Teclado             Controle
+Chamar o cavalo               H                   LB + direcional para cima
+Seguir / esperar              J                   LB + direcional para baixo
+Montar e desmontar            F                   Y / Triângulo
+Andar e virar                 WASD + mouse        analógicos esquerdo e direito
+Subir a andadura              toque em Shift      toque em A / X do PlayStation
+Galope acelerado              segurar Shift       segurar A / X do PlayStation
+Frear                         segurar Ctrl        segurar RB / R1
+Trocar a câmera               O                   Back / Select
+
+- O cavalo vai para onde a câmera aponta. Andaduras: passo, trote, meio
+  galope e galope. Solte a direção para ele parar aos poucos.
+- H traz sempre o mesmo cavalo, que fica parado perto de você. Um cavalo novo
+  só aparece se o seu morrer ou se o jogo o apagar.
+- Com J, ele acompanha atrás ou ao lado. Aperte J de novo para ele esperar.
+- Câmeras: perto, média, longe e primeira pessoa.
+
+
+SAÚDE E SUJEIRA
+
+- O fôlego é infinito. A barra fica sempre cheia.
+- Tiros, atropelamentos, batidas fortes e quedas tiram saúde. Parado, o
+  cavalo se recupera em cerca de 5 segundos. Muito ferido, ele não galopa.
+  Com a saúde em zero, ele morre.
+- Terra, areia e lama sujam o cavalo aos poucos. A água limpa: cerca de 25
+  segundos para as partes cobertas, ou uns 7 minutos de chuva forte.
+- O pelo molhado seca em 8 segundos fora da água e da chuva.
+
+
+CONFIGURAR
+
+Teclas, velocidades, câmera e tamanho do cavalo:
+   scripts\lib\cavalo_vi\HorseConfiguration.luau
+Saúde, fôlego e barras na tela:
+   scripts\lib\cavalo_vi_saude\HorseVitalsConfiguration.luau
+Sujeira e água:
+   scripts\lib\cavalo_vi_pelo\HorseCoatConfiguration.luau
+
+Um valor inválido volta ao padrão e gera um aviso no vise.log.
+Para o fôlego gastar, use folego_infinito = false no arquivo de saúde.
+Saúde e sujeira são opcionais: sem a pasta cavalo_vi_saude ou cavalo_vi_pelo,
+o resto continua funcionando.
+
+
+REMOVER
+
+Feche o jogo e apague:
+- scripts\cavalo_vi.luau
+- scripts\lib\cavalo_vi, scripts\lib\cavalo_vi_saude e scripts\lib\cavalo_vi_pelo
+- os arquivos horseride* de mods\stream\addon
+
+
+LIMITES CONHECIDOS
+
+- Feito para um jogador,.
+- Testado no jogo com o Jason e Com a Lucia
+- Não há animação própria de tiro montado. Na sela, vale o que o jogo fizer.
+- Não use junto com o script do mod Ofhorse (scripts\horseride.luau): os dois
+  disputam o mesmo cavalo.
+- Se outro mod usar H, J ou O, troque a tecla na configuração.
+- O jogo não dá identidade fixa aos cavalos. Ao reabrir, o primeiro cavalo
+  chamado recebe a sujeira do último que você usou.
+- Achou um problema? Envie o vise.log junto com o relato.
+
+
+CRÉDITOS E LICENÇA
+
+Baseado no Ofhorse 1.0.0, (c) keiranross:
+https://github.com/keiranross/Ofhorse
+
+Deste projeto vêm a base do código e os arquivos horseride* de
+mods\stream\addon: animações do cavaleiro, cabresto e rédeas. O código foi
+modificado e ampliado em dezembro de 2026. O arquivo horseride@ride.zcd é uma
+versão modificada; o programa que fez o ajuste está em "fonte-da-animacao".
+Os outros arquivos horseride* são os do Ofhorse 1.0.0, sem mudança. O pacote
+original e o código dele estão no endereço acima.
+
+Licença GPL-3.0, texto completo em LICENSE.txt. Você pode usar,
+modificar e redistribuir, desde que mantenha a mesma licença, os créditos e o
+código-fonte aberto. Sem garantia de qualquer tipo.
+
+Projeto de fãs, sem ligação com a Rockstar Games ou a Take-Two.
